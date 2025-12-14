@@ -73,3 +73,5 @@ ls --color=auto
 mor ./index.js
 more ./index.js
 cd ..
+ls --color=auto
+cd ..
