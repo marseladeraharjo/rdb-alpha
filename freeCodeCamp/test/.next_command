@@ -256,3 +256,5 @@ fnd
 find
 find ./website-boilerplate/
 clear
+echo goodbye
+echo goodbye terminal
