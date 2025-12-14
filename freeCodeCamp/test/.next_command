@@ -190,3 +190,5 @@ find images
 find -r
 find -a
 find -name images
+ls --color=auto
+mv ./header.png ./client/assets/images/
