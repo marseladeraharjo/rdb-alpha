@@ -225,3 +225,7 @@ find
 remdir ./fonts/
 rmdir ./fonts/
 rm --help
+rmdir -r ./fonts/
+rmdir --r ./fonts/
+rmdir --help
+rm -r ./fonts/
