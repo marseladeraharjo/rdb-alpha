@@ -55,3 +55,4 @@ cls
 clear
 ls --color=auto
 more ./package.json
+clear
