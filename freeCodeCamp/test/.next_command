@@ -169,3 +169,14 @@ cd ./assets/
 mkdir images
 cd ./images/
 touch background.jpg
+cd ..
+cd ../../
+clear
+ls --color=auto
+cd ./client/
+ls --color=auto
+cd ./assets/
+ls --color=auto
+cd ./images/
+ls --color=auto
+cd ../../..
