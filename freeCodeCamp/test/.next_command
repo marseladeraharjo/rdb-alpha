@@ -128,3 +128,4 @@ rm ./header.png
 ls --color=auto
 remove ./footer.jpeg
 rm ./footer.jpeg
+ls --color=auto
