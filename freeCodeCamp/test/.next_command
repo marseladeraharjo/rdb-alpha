@@ -186,3 +186,7 @@ mv ./header.png ..
 ls --color=auto
 cd ..
 ls --color=auto
+find images
+find -r
+find -a
+find -name images
