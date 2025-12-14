@@ -229,3 +229,4 @@ rmdir -r ./fonts/
 rmdir --r ./fonts/
 rmdir --help
 rm -r ./fonts/
+ls --color=auto
