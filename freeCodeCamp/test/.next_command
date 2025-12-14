@@ -49,3 +49,9 @@ pwd
 ls --color=auto
 cd ..
 ls --color=auto
+cat ./package.json
+ls --color=auto
+cls
+clear
+ls --color=auto
+more ./package.json
