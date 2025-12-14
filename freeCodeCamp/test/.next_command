@@ -164,3 +164,4 @@ find -name src
 find
 ./client/
 cd ./client/
+mkdir assets
