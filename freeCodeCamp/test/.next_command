@@ -137,3 +137,5 @@ ls --color=auto
 mkdir fonts
 __vsc_prompt_cmd_original
 ls --color=auto
+clear
+mv ./roboto.woff ./fonts/
