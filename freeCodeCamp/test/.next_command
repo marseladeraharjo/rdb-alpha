@@ -140,3 +140,4 @@ ls --color=auto
 clear
 mv ./roboto.woff ./fonts/
 find
+mv ./lato.ttf fonts
