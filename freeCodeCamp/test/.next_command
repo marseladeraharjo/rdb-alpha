@@ -46,3 +46,4 @@ ls --color=auto
 cd ./test/
 echo pwd
 pwd
+ls --color=auto
